@@ -41,7 +41,7 @@ The agents collaborate using **CrewAI’s** orchestration framework and **Gemini
 
 ```bash
 # Clone the repository
-git clone https://github.com/<your-username>/crewai-customer-support-automation.git
+git clone https://github.com/Annamalai23/CrewAI_CustomerChatbot_Gemini.git
 cd crewai-customer-support-automation
 
 # Install dependencies
@@ -118,8 +118,8 @@ Instead, use `.env` files or GitHub Secrets.
 
 **Annamalai R**  
 💼 AI Developer | Automation Enthusiast  
-📧 [YourEmail@example.com]  
-🌐 [LinkedIn Profile or Portfolio Link]
+📧 [annaraghu2308@gmail.com]  
+🌐 (https://www.linkedin.com/in/annamalai-r-r-b5191b183/)
 
 ---
 
